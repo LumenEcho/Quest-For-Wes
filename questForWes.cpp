@@ -1,13 +1,4 @@
-/*
-    Program: lab4.cpp
-    Authors: Vincent Pestilli & Wesley Ni
-    Date: 9-26-24
-    Purpose: Rock paper scissors roguelike rpg
 
-    Note: Because there is so much code, I'm going to comment every line that has a grading requirement on it. 
-    Just control+f and search "requirement" and go through them. Enjoy!
-
-*/
 
 #include <cstdlib>
 #include <iostream>
